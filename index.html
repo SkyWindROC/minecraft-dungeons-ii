@@ -253,7 +253,14 @@ dialog{padding:14px}.grid{gap:12px}#query{flex-basis:100%}#cat,#loc{flex:1;min-w
 }
 @media(max-width:410px){.build{padding:10px}.source{font-size:9px}.build strong{font-size:14px;letter-spacing:0}.stats{gap:4px 8px}.hero{padding:16px}.caption{font-size:11.5px}.actions a{font-size:13px;padding:0 6px}}
 @media(max-width:367px){.build .icon,.actions a span{display:none}.build strong{grid-column:1/3}.hero{padding:12px}.brand-signature{width:67px}.stats b{margin-right:2px}.stats{font-size:11px}}
-@media print{nav,.actions,.builds,.heading,.nebula,#starfield,dialog>button{display:none}*{background:white!important;color:black!important}.box,details{break-inside:avoid}}
+@media print{nav,.actions,.builds,.heading,.nebula,#starfield,dialog>button{display:none}*{background:white!important;color:black!important}.box,details{break-inside:avoid}}.hero{margin-inline:auto}
+#plan h2 small{margin-left:.35em}
+@media(max-width:760px){#plan h2 small{margin-left:0} .stats{display:grid;grid-template-columns:max-content max-content;column-gap:24px}.stats b{font-size:16px}.stats span{font-size:13px}.build .caption{font-size:12px}}
+@media(max-width:367px){.stats{column-gap:12px}.stats span{font-size:12px}}
+@media(min-width:761px) and (max-width:900px){.builds{grid-template-columns:repeat(5,minmax(0,1fr))}.build{padding:12px}.build strong{font-size:15px}}
+@media(max-width:760px){.build .icon{grid-column:1;grid-row:1}.build strong{grid-row:1}.build:not(:has(.source)) strong{grid-column:2/-1}}
+@media(max-width:367px){.build:not(:has(.source)) strong{grid-column:1/-1}}
+
 </style>
 </head>
 <body>
